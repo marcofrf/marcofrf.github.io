@@ -1,3 +1,5 @@
+// Includes the website frame
+
 async function loadComponent(id, filename) {
   const el = document.getElementById(id);
   if (!el) return;

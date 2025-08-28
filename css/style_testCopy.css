@@ -10,6 +10,7 @@ body{
     position:relative;
     font: inherit;
     display: flex;
+    flex-direction: column;
     align-items: center;
     justify-content: center;
     overflow:hidden;
@@ -270,56 +271,56 @@ img{
   }
   
 .dropbtn {
-background-color: transparent;
-color: white;
-padding: 16px 20px 0px 10px;
-font-size: inherit;
-font-family: inherit;
-letter-spacing: 2px;
-text-transform: uppercase;
-border: none;
-cursor: pointer;
-z-index: 20;
-text-decoration: underline 0.15em rgba(255,255,255,0);
-transition: text-decoration-color 300ms;
-text-underline-offset: 3px;
+    background-color: transparent;
+    color: white;
+    padding: 16px 20px 0px 10px;
+    font-size: inherit;
+    font-family: inherit;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    border: none;
+    cursor: pointer;
+    z-index: 20;
+    text-decoration: underline 0.15em rgba(255,255,255,0);
+    transition: text-decoration-color 300ms;
+    text-underline-offset: 3px;
 }
 
 /* Dropdown content - hidden by default */
 .dropdown-content {
-display: none;
-position: absolute;
-background-color: transparent;
-min-width: 160px;
-z-index: 1;
-white-space: nowrap;  /* Prevent wrapping of text */
+    display: none;
+    position: absolute;
+    background-color: transparent;
+    min-width: 160px;
+    z-index: 1;
+    white-space: nowrap;  /* Prevent wrapping of text */
 }
 
 /* Style the links inside the dropdown */
 .dropdown-content a {
-color: white;
-text-decoration: underline 0.15em rgba(255,255,255,0);
-transition: text-decoration-color 300ms;
-text-underline-offset: 3px;
-display: inline-block;
-padding: 20px 10px 10px 10px;
+    color: white;
+    text-decoration: underline 0.15em rgba(255,255,255,0);
+    transition: text-decoration-color 300ms;
+    text-underline-offset: 3px;
+    display: inline-block;
+    padding: 20px 10px 10px 10px;
 
 }
 
 /* Change color on hover */
 .dropdown-content a:hover {
-background-color: transparent;
-text-decoration-color: rgba(255, 255, 255, 0.5);
+    background-color: transparent;
+    text-decoration-color: rgba(255, 255, 255, 0.5);
 }
 
 /* Show the dropdown when hovering over the button */
 .dropdown:hover .dropdown-content{
-display: flex;
-justify-content: space-between;  /* Spread out the items */
+    display: flex;
+    justify-content: space-between;  /* Spread out the items */
 }
 
 .dropbtn:hover{
-text-decoration-color: rgba(255, 255, 255, 0.5);
+    text-decoration-color: rgba(255, 255, 255, 0.5);
 }
 
 /*SITE TITLE*/
@@ -434,17 +435,17 @@ text-decoration-color: rgba(255, 255, 255, 0.5);
 /* INTRO PAGE DIV AND TEXT*/
 
 .content{
-    position:inherit;
+    position:absolute;
     font: inherit;
-    align-items: inherit;
+    display:flex;
+    align-items: start;
     justify-content: inherit;
-    width:90%;
+    width:100%;
     height:75%;
-    top: 20px;
     z-index:30;
-    overflow: scroll;
-    opacity:0;
+    overflow:scroll;
 }
+
 .content::-webkit-scrollbar{
     display: none;
   }
@@ -539,14 +540,37 @@ text-decoration-color: rgba(255, 255, 255, 0.5);
 
 /*PROJECTS PAGE*/
 
+.filters{
+    position: relative;
+    display: inline-flex;
+    align-self: end;
+    justify-content:left;
+    margin-top:5%;
+    height:4%;
+    width:40%;
+    background-color: rgba(255, 255, 255, 0);
+}
+.filter{
+    position:relative;
+    text-align: center;
+    text-transform: uppercase;
+    width:100px;
+    height:100%;
+    margin-right:20px;
+    border-color: white;
+    border-width:1px;
+    border-style:dotted;
+    border-radius:0px;
+
+}
+
 .projects{
     position: relative;
     display: flex;
     flex-wrap: wrap;
     justify-content: inherit;
     width:100%;
-    top: 20px;
-    gap:5%;
+    gap: 1%;
 }
 
 .project{
@@ -579,17 +603,20 @@ text-decoration-color: rgba(255, 255, 255, 0.5);
 
 .project-thumb {
     position: relative;
+    align-content: center;
     border: 1px solid rgba(255, 255, 255, 0.5);
     width: 480px;
     height: 270px;
-    margin-top: 4%;
-    margin-bottom: 1%;
+    width:30%;
+    margin:0px;
 }
+
 .project-thumb:hover .project-thumb-desc{
     opacity:1;
 }
 
 .project-thumb a{
+    position:relative;
     display:block;
     width:100%;
     height:100%;

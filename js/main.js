@@ -1,3 +1,4 @@
+// main js script
 
 var fileName = location.href.split("/").slice(-1); 
 var mobile = window.matchMedia("(max-width: 600px)").matches;
